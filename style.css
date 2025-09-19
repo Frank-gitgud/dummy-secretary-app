@@ -1,0 +1,115 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #f0f4f8, #d9e4ec);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+section {
+  margin: 20px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  max-width: 750px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+  border-left: 5px solid #007bff;
+  padding-left: 10px;
+  color: #007bff;
+}
+
+input, select, button {
+  padding: 10px 12px;
+  margin: 6px 4px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+button {
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+button:hover {
+  background: linear-gradient(90deg, #0056b3, #004494);
+  transform: scale(1.05);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px 15px;
+  margin: 8px 0;
+  border-radius: 8px;
+  background: #f9fafc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.priority-badge {
+  font-size: 13px;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: white;
+}
+
+/* Critical ⬤ Red */
+.critical {
+  background: #e74c3c;
+}
+.critical::before {
+  content: "⬤";
+}
+
+/* High ⬤ Orange */
+.high {
+  background: #e67e22;
+}
+.high::before {
+  content: "⬤";
+}
+
+/* Medium ⬤ Blue */
+.medium {
+  background: #3498db;
+}
+.medium::before {
+  content: "⬤";
+}
+
+/* Low ⬤ Green */
+.low {
+  background: #2ecc71;
+}
+.low::before {
+  content: "⬤";
+}

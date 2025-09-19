@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dummy Secretary App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dummy Secretary App</h1>
+  </header>
+
+  <section>
+    <h2>Add Task</h2>
+    <input type="text" id="newTask" placeholder="Enter task">
+    <input type="number" id="newTaskDuration" placeholder="Duration (minutes)">
+    <select id="newTaskPriority">
+      <option value="Critical">Critical</option>
+      <option value="High">High</option>
+      <option value="Medium">Medium</option>
+      <option value="Low">Low</option>
+    </select>
+    <button onclick="addTask()">Add Task</button>
+  </section>
+
+  <section>
+    <h2>Task List</h2>
+    <ul id="taskList"></ul>
+  </section>
+
+  <section>
+    <h2>Suggested Work Order</h2>
+    <ul id="suggestedList"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
